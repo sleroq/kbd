@@ -18,8 +18,12 @@ Thumb keys from left to right, as seen from above:
 
     Num    Cmd    Space    |    Enter    Shift    Backspace
 
-All letters, punctuation and thumbs act on press. No tap/hold, tap dance or
-combos. Hold Backspace to repeat. Cmd is Super on Linux. For Cmd+X/C/V/Z,
+Slash is the only tap/hold key. Tap `/` for slash or hold Shift and tap `/`
+for `?`. Hold `/` for 200 ms, then press an app letter for rcmd (Right Cmd).
+Slash fires on release and no longer repeats. For immediate slash and repeat,
+restore the plain `/` binding on the base layer in Entropy.
+
+Hold Backspace to repeat. Cmd is Super on Linux. For Cmd+X/C/V/Z,
 use the left middle thumb and the usual letters. Shift moved to the right
 thumb to make room for left-hand digits. This is the Mac-first board.
 

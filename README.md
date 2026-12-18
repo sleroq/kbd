@@ -18,14 +18,14 @@ Thumb keys from left to right, as seen from above:
 
     Num    Cmd    Space    |    Enter    Shift    Backspace
 
-Slash is the only tap/hold key. Tap `/` for slash or hold Shift and tap `/`
-for `?`. Hold `/` for 200 ms, then press an app letter for rcmd (Right Cmd).
-Slash fires on release and no longer repeats. For immediate slash and repeat,
-restore the plain `/` binding on the base layer in Entropy.
+**Why these keys?** Mac first. Prefer layers over timed holds.
 
-Hold Backspace to repeat. Cmd is Super on Linux. For Cmd+X/C/V/Z,
-use the left middle thumb and the usual letters. Shift moved to the right
-thumb to make room for left-hand digits. This is the Mac-first board.
+- **Plain letters** — no home-row modifier lag.
+- **Direct Enter, Space, Backspace** — immediate typing, repeat and modified deletion.
+- **Left Cmd + X/C/V/Z** — familiar one-handed edits. Cmd doubles as Linux Super.
+- **Left Num, right Shift** — type digits with the mouse hand free.
+- **Hold `/` 200 ms + letter** — switch apps via rcmd without leaving the letter layer.
+- **Tap `/` or Shift + `/`** — `/` or `?` on release. Only timed key; restore plain `/` for repeat.
 
 ### Hold Num (left outer thumb)
 
@@ -43,11 +43,10 @@ thumb to make room for left-hand digits. This is the Mac-first board.
 | Z or slash | Hold for Symbols |
 | Y | Hold for Fn |
 
-- **Word movement:** hold Num + X and tap H or L. Add Shift for selection.
-- **Delete:** hold Num + X for Option or Num + C for Ctrl, then press or
-  hold Backspace. Cmd + Backspace works directly.
-- **Cmd + Tab:** hold Num + O, then tap V. Num + O also gives Super + digits
-  without pressing two left thumb keys together.
+- **Num + X + H/L** — move by word (Option + arrow). Add Shift to select.
+- **Num + X/C + Backspace** — Option/Ctrl + Backspace. Hold to repeat.
+- **Num + O + V** — Cmd + Tab. O avoids pressing two left thumb keys together.
+- **Ctrl + O** — hold Num + C, release Num, tap O. Keep Num for arrows; release it for letters.
 
 ### Hold Num, then Z or slash (Symbols)
 

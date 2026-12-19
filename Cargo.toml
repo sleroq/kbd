@@ -1,0 +1,20 @@
+[package]
+name = "kbd"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+anyhow = "1"
+nusb = "0.2"
+postcard = { version = "1", features = ["use-std"] }
+# Match Entropy v0.7's Ergohaven Rynk wire protocol and native key actions.
+rmk-types = { git = "https://github.com/ergohaven/rmk.git", rev = "25ba9a57dd21f4470723e977038a390c2559d37c", default-features = false, features = ["host", "ergohaven"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+hidapi = { version = "2.6", default-features = false, features = ["linux-native-basic-udev"] }
+
+[target.'cfg(not(target_os = "linux"))'.dependencies]
+hidapi = { version = "2.6", features = ["macos-shared-device"] }

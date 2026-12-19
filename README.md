@@ -1,15 +1,16 @@
 # Split keyboard layouts
 
-[Requirements for future layouts](REQUIREMENTS.md) · [OP36 shortcuts](#op36-shortcuts)
+[Requirements for future layouts](REQUIREMENTS.md) · [OP36 shortcuts](#op36-shortcuts) · [K:03 shortcuts](#k03-shortcuts)
 
 | Board | Configurator | Typing layout | Other export |
 | --- | --- | --- | --- |
 | 42-key split (model unconfirmed) | Vial | [Untitled.vil](vial-42/Untitled.vil) | [Earlier variant](vial-42/default-new.vil) |
 | Ergohaven OP36 (RMK/Rynk) | [Entropy](https://github.com/ergohaven/entropy) | [Typing.entlayout](op36/Typing.entlayout) | [Before customization](op36/Before.entlayout) |
+| Ergohaven K:03 v3/v4 (Vial) | [Entropy](https://github.com/ergohaven/entropy) | [Typing.entlayout](k03/Typing.entlayout) | [Before customization](k03/Before.entlayout) |
 
 Back up the connected keyboard first. Load only a matching board's file.
-In Entropy, choose **OP36 → Import layout** and include settings. To undo the
-customization, import **Before.entlayout** with settings. The earlier Vial
+In Entropy, choose **\<board\> → Import layout** and include settings. To undo
+the customization, import **Before.entlayout** with settings. The earlier Vial
 variant is a separate layout, not a factory backup.
 
 ## OP36 shortcuts
@@ -63,3 +64,35 @@ Thumb keys from left to right, as seen from above:
 - Q–R, A–F and Z–V give F1–F12 in groups of four.
 - T / G / B control volume up / mute / volume down.
 - M / comma / period select previous track / play-pause / next track.
+
+## K:03 shortcuts
+
+Bottom row and angled thumbs from left to right, as seen from above:
+
+    TG(Num)   Alt   [Num   Super   Space]   |   [Enter   Shift   Backspace]   RAlt   RGui
+
+**Why these keys?** Linux first (`interplanetary`), macOS compatible, zero tap/hold.
+
+- **Same core & thumbs as OP36** — `Num / Super / Space | Enter / Shift / Backspace`
+  and all 30 inner keys share OP36 positions across Base, Num, Symbols and Fn.
+- **One-handed numbers under `QWERT` / `ASDFG`** — hold left outer thumb (`Num`)
+  for momentary `1–5` / `6–0`, or tap `TG(Num)` (under `X`) to toggle the Num layer
+  on/off with one hand.
+- **Direct `F1–F12` top row** — `F1–F6 | F7–F12` sit across the top row on Base,
+  giving 1-chord `Super + F8/F9` and `Ctrl + Alt + F1–F12` on Linux.
+- **Direct Linux & gaming left edge** — outer column is `F1`, `Tab`, `LCtl`
+  (matching `ctrl:nocaps`) and `LShift`. Toggle **Gaming** (`Fn + \`, i.e.
+  `Num + Y + \`) to turn the top row into `Esc` + `1–5 | 6–0` + `` ` `` for
+  Minecraft hotbar selection without blocking `WASD`.
+- **Direct punctuation & Russian** — `\` (right of `P`), `'` (right of `;`, `э`),
+  `[` (right of `B`, `х`), `]` (left of `N`, `ъ`), plain `/` (`.`); `` ` `` (`ё`)
+  lives on `Sym + H` and `Sym + '`.
+- **Linux WM & layout toggle** — `LCtl + Super` switches US/RU; `Super + QWERT/ASDFG`
+  focuses workspaces 1–10; `Super + 1–0` tags workspaces via `Num + O + QWERT/ASDFG`
+  (or `TG(Num)` + `Super + QWERT/ASDFG`); `Alt + Enter` opens a floating terminal;
+  `Ctrl + Alt + L` locks.
+- **Mac `rcmd` with no hold lag** — dedicated `RGui` (apps) and `RAlt` (windows) on
+  the right bottom row. `Super` acts as Cmd, `Alt` as Option, `LCtl` as terminal Ctrl.
+- **Symbols & Fn** — hold right pinky (`Sym`, right of `/`), `Num + Z`, or `Num + /`
+  for Symbols; `Num + Y` or `Sym + B` for Fn + Media (plus brightness up/down on
+  `[`/`]` and Gaming toggle on `\`).

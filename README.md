@@ -8,11 +8,6 @@
 | Ergohaven OP36 (RMK/Rynk) | [Entropy](https://github.com/ergohaven/entropy) | [Typing.entlayout](op36/Typing.entlayout) | [Before customization](op36/Before.entlayout) |
 | Ergohaven K:03 v3/v4 (Vial) | [Entropy](https://github.com/ergohaven/entropy) | [Typing.entlayout](k03/Typing.entlayout) | [Before customization](k03/Before.entlayout) |
 
-Back up the connected keyboard first. Load only a matching board's file.
-In Entropy, choose **\<board\> → Import layout** and include settings. To undo
-the customization, import **Before.entlayout** with settings. The earlier Vial
-variant is a separate layout, not a factory backup.
-
 ## OP36 shortcuts
 
 Thumb keys from left to right, as seen from above:

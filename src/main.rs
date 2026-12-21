@@ -9,8 +9,9 @@ use std::time::{SystemTime, UNIX_EPOCH};
 use anyhow::{Context, Result, bail, ensure};
 use layout::{Key, Layout, Model};
 
-const USAGE: &str = "Usage: ./kbd <check|apply> <k03|op36|vial-42> [layout file or backup.json]
-Defaults to Typing.entlayout (Untitled.vil for vial-42). Connect one matching USB board.
+const USAGE: &str =
+    "Usage: ./kbd <check|apply> <k03|op36|vial-42> [--ble] [layout file or backup.json]
+Defaults to Typing.entlayout (Untitled.vil for vial-42). USB unless --ble (OP36 only).
 check reads only; apply backs up, writes differences and verifies. Covers keys and
 portable settings, plus vial-42 tap dances. Does not install GUI metadata or macros.";
 
@@ -24,7 +25,7 @@ fn main() -> Result<()> {
         return Ok(());
     }
     ensure!(
-        (2..=3).contains(&args.len()) && matches!(args[0].as_str(), "check" | "apply"),
+        args.len() >= 2 && matches!(args[0].as_str(), "check" | "apply"),
         USAGE
     );
     let model = match args[1].as_str() {
@@ -33,16 +34,20 @@ fn main() -> Result<()> {
         "vial-42" => Model::Vial42,
         _ => bail!(USAGE),
     };
-    let target = model.load(args.get(2).map(String::as_str))?;
+    let ble = args.get(2).is_some_and(|arg| arg == "--ble");
+    ensure!(!ble || model == Model::Op36, "--ble requires op36");
+    let file = if ble { 3 } else { 2 };
+    ensure!(args.len() <= file + 1, USAGE);
+    let target = model.load(args.get(file).map(String::as_str))?;
     let mut device = match model {
-        Model::Op36 => Device::Rynk(Box::new(rynk::open()?)),
+        Model::Op36 => Device::Rynk(Box::new(rynk::open(ble)?)),
         _ => Device::Vial(vial::open(model)?),
     };
     let current = device.read(model, &target)?;
     if current != target {
         describe_changes(model, &current, &target);
         ensure!(args[0] == "apply", "Layout differs; nothing written");
-        backup(&args[1], &current)?;
+        backup(&args[1], ble, &current)?;
         device.apply(model, &current, &target)?;
         let actual = device.read(model, &target)?;
         if actual != target {
@@ -60,14 +65,15 @@ fn main() -> Result<()> {
     Ok(())
 }
 
-fn backup(board: &str, state: &Layout) -> Result<()> {
+fn backup(board: &str, ble: bool, state: &Layout) -> Result<()> {
     fs::create_dir_all("backups")?;
     let time = SystemTime::now().duration_since(UNIX_EPOCH)?.as_millis();
     let path = format!("backups/{board}-{time}.json");
     let file = File::create_new(&path)?;
     serde_json::to_writer(&file, state)?;
     file.sync_all()?;
-    println!("Restore with: ./kbd apply {board} {path}");
+    let flag = if ble { " --ble" } else { "" };
+    println!("Restore with: ./kbd apply {board}{flag} {path}");
     Ok(())
 }
 

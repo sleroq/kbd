@@ -4,19 +4,17 @@
 
 ![Key placement at the same scale, with thumb keys highlighted: OP36 (36 keys), Vial split (42 keys) and K:03 (60 keys).](docs/key-placement.svg)
 
-| Board | Configurator | Typing layout | Other export |
-| --- | --- | --- | --- |
-| Ergohaven OP36 (RMK/Rynk) | [Entropy](https://github.com/ergohaven/entropy) | [Typing.entlayout](op36/Typing.entlayout) | [Before customization](op36/Before.entlayout) |
-| 42-key split (model unconfirmed) | Vial | [Untitled.vil](vial-42/Untitled.vil) | [Earlier variant](vial-42/default-new.vil) |
-| Ergohaven K:03 v3/v4 (Vial) | [Entropy](https://github.com/ergohaven/entropy) | [Typing.entlayout](k03/Typing.entlayout) | [Before customization](k03/Before.entlayout) |
+| Board | Configurator | Typing layout |
+| --- | --- | --- |
+| Ergohaven OP36 (RMK/Rynk) | [Entropy](https://github.com/ergohaven/entropy) | [Typing.entlayout](op36/Typing.entlayout) |
+| 42-key split (model unconfirmed) | Vial | [Untitled.vil](vial-42/Untitled.vil) |
+| Ergohaven K:03 v3/v4 (Vial) | [Entropy](https://github.com/ergohaven/entropy) | [Typing.entlayout](k03/Typing.entlayout) |
 
 ## OP36 shortcuts
 
-Thumb keys from left to right, as seen from above:
-
     Num    Cmd    Space    |    Enter    Shift    Backspace
 
-**Why these keys?** Mac first. Prefer layers over timed holds.
+**Why these keys?** Mac first. Layers over timed holds.
 
 - **Plain letters** — no home-row modifier lag.
 - **Direct Enter, Space, Backspace** — immediate typing, repeat and modified deletion.

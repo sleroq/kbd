@@ -38,31 +38,31 @@ Thumb keys from left to right, as seen from above:
 | N M comma | Home, Escape, End |
 | U I | Page Down, Page Up |
 | X / C | Option / Ctrl |
-| V / B | Tab / Delete |
-| O / semicolon | Cmd (Super) / right Option |
-| P / period | Print Screen / F15 |
+| V / B | Tab / left Shift |
+| Tab (right of L) / period | Ctrl + Tab / Ctrl + Shift + Tab |
+| O / P | Cmd (Super) / semicolon |
 | Z or slash | Hold for Symbols |
 | Y | Hold for Fn |
 
 - **Num + X + H/L** — move by word (Option + arrow). Add Shift to select.
 - **Num + X/C + Backspace** — Option/Ctrl + Backspace. Hold to repeat.
-- **Num + O + V** — Cmd + Tab. O avoids pressing two left thumb keys together.
+- **Cmd + Tab** — hold Cmd and tap the key right of L. On Num, use **Num + O + V**.
 - **Ctrl + O** — hold Num + C, release Num, tap O. Keep Num for arrows; release it for letters.
 
 ### Hold Num, then Z or slash (Symbols)
 
-- QWERT and ASDFG give shifted digits. On US English: `! @ # $ %` and `^ & * ( )`.
+- QWERT and ASDFG give shifted digits except R: macOS region to clipboard (Ctrl + Cmd + Shift + 4). Use Num + Shift + R for `$`.
   Use Z with the mouse in the right hand. Use slash to free the left pinky.
-- H J K L semicolon give grave, minus, equals, left bracket and right bracket.
-  Add Shift for their shifted forms. Y = backslash, P = quote, U = Tab.
+- H J K L Tab give grave, minus, equals, left bracket and right bracket.
+  I/O give `_`/`+`. Y = backslash, P = quote, U = Tab, M = right Option.
 - X C V send Ctrl+X/C/V. Use slash as the layer key to free the left hand.
 - Hold B as well for the original Adjust layer. Y through P select Bluetooth
-  profiles. Avoid Q (bootloader) and semicolon (clear bond).
+  profiles. Avoid Q (bootloader) and the key right of L (clear bond).
 
 ### Hold Num, then Y (Fn)
 
 - Q–R, A–F and Z–V give F1–F12 in groups of four.
-- T / G / B control volume up / mute / volume down.
+- T / G / B control volume up / mute / volume down. H / J / O give Print Screen / Delete / F15.
 - M / comma / period select previous track / play-pause / next track.
 
 ## K:03 shortcuts
@@ -74,7 +74,7 @@ Bottom row and angled thumbs from left to right, as seen from above:
 **Why these keys?** Linux first (`interplanetary`), macOS compatible, zero tap/hold.
 
 - **Same core & thumbs as OP36** — `Num / Super / Space | Enter / Shift / Backspace`
-  and all 30 inner keys share OP36 positions across Base, Num, Symbols and Fn.
+  except K:03 keeps Shift + Tab on Num + B and `$` on Sym + R.
 - **One-handed numbers under `QWERT` / `ASDFG`** — hold left outer thumb (`Num`)
   for momentary `1–5` / `6–0`, or tap `TG(Num)` (under `X`) to toggle the Num layer
   on/off with one hand.
@@ -84,7 +84,7 @@ Bottom row and angled thumbs from left to right, as seen from above:
   (matching `ctrl:nocaps`) and `LShift`. Toggle **Gaming** (`Fn + \`, i.e.
   `Num + Y + \`) to turn the top row into `Esc` + `1–5 | 6–0` + `` ` `` for
   Minecraft hotbar selection without blocking `WASD`.
-- **Direct punctuation & Russian** — `\` (right of `P`), `'` (right of `;`, `э`),
+- **Direct punctuation & Russian** — `\` (right of `P`), `'` (right of Tab, `э`), `;` (`Num + P`, `ж`),
   `[` (right of `B`, `х`), `]` (left of `N`, `ъ`), plain `/` (`.`); `` ` `` (`ё`)
   lives on `Sym + H` and `Sym + '`.
 - **Linux WM & layout toggle** — `LCtl + Super` switches US/RU; `Super + QWERT/ASDFG`

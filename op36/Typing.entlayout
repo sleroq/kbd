@@ -3127,7 +3127,7 @@
         "id": "hold_on_other_key_press",
         "qsid": 23,
         "width": "u8",
-        "value": 0
+        "value": 1
       },
       {
         "id": "quick_tap_term",

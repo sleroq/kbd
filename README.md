@@ -25,8 +25,8 @@ Thumb keys from left to right, as seen from above:
 - **Direct Enter, Space, Backspace** — immediate typing, repeat and modified deletion.
 - **Left Cmd + X/C/V/Z** — familiar one-handed edits. Cmd doubles as Linux Super.
 - **Left Num, right Shift** — type digits with the mouse hand free.
-- **Hold `/` 200 ms + letter** — switch apps via rcmd without leaving the letter layer.
-- **Tap `/` or Shift + `/`** — `/` or `?` on release. Only timed key; restore plain `/` for repeat.
+- **Hold `/` + letter** — Right Cmd activates on the next keypress or after 200 ms, whichever comes first.
+- **Tap `/` or hold Shift first and tap `/`** — release `/` before the next key to type `/` or `?`. Restore plain `/` for repeat.
 
 ### Hold Num (left outer thumb)
 
